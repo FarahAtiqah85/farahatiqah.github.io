@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Farah Atiqah - Personal Detail</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: white;
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .navbar {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 15px;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #cccccc;
+            letter-spacing: 2px;
+        }
+
+        .title {
+            text-align: center;
+            margin: 40px 0 30px;
+        }
+
+        .top-quote {
+            font-style: italic;
+            color: #666;
+            letter-spacing: 2px;
+            margin-top: 15px;
+            font-size: 15px;
+        }
+
+        .title h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            letter-spacing: 2px;
+            margin: 0;
+        }
+
+        .layout {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 30px;
+            width: 90%;
+            margin: auto;
+        }
+
+        .side-images {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .side-images img {
+            width: 140px;
+            height: 150px;
+            border-radius: 15px;
+            object-fit: cover;
+            transition: 0.4s;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .side-images img:hover {
+            transform: scale(1.08) rotate(1deg);
+            filter: grayscale(20%);
+        }
+
+        .table-container {
+            width: 60%;
+            box-shadow: 0px 8px 20px rgba(0,0,0,0.12);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+        }
+
+        td {
+            padding: 16px;
+            transition: 0.3s;
+        }
+
+        td:first-child {
+            font-weight: bold;
+            width: 35%;
+            background-color: #bfbfbf;
+            letter-spacing: 1px;
+        }
+
+        td:last-child {
+            background-color: #f7f7f7;
+        }
+
+        tr {
+            border-bottom: 1px solid #ddd;
+        }
+
+        tr:hover td:first-child {
+            background-color: #9f9f9f;
+            color: white;
+        }
+
+        tr:hover td:last-child {
+            background-color: #eeeeee;
+        }
+
+        .music-box {
+            width: 60%;
+            margin: 45px auto;
+            background: linear-gradient(to right, #f5f5f5, #ebebeb);
+            padding: 35px;
+            border-radius: 22px;
+            text-align: center;
+            box-shadow: 0px 5px 18px rgba(0,0,0,0.10);
+            transition: 0.4s;
+        }
+
+        .music-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 10px 22px rgba(0,0,0,0.15);
+        }
+
+        .music-box h2 {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            font-size: 32px;
+        }
+
+        .music-box p {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .song-title {
+            margin-top: 18px;
+            margin-bottom: 18px;
+            font-size: 15px;
+        }
+
+        audio {
+            width: 85%;
+            margin-top: 10px;
+        }
+
+        .footer {
+            background-color: black;
+            color: white;
+            padding: 25px 0;
+            margin-top: 60px;
+        }
+
+        .footer-top {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .footer-left {
+            text-align: center;
+        }
+
+        .footer-left p {
+            margin: 3px 0;
+            font-size: 15px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        .social-icons {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 18px;
+        }
+
+        .social-icons a {
+            color: white;
+            font-size: 30px;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #cccccc;
+            transform: translateY(-5px) scale(1.15);
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="index.html">Homepage</a>
+    <a href="PERSONAL.html">Personal Detail</a>
+    <a href="EDUCATION.html">Educational</a>
+    <a href="EXPERIENCE.html">Working Experience</a>
+    <a href="SKILLS.html">Skills</a>
+    <a href="ACHIEVEMENT.html">Achievement</a>
+    <a href="CONTACT.html">Contact</a>
+</div>
+
+<div class="title">
+
+    <h1>🖤 PERSONAL DETAILS 🖤</h1>
+
+    <p class="top-quote">
+        “Every chapter of life tells a meaningful story.”
+    </p>
+
+</div>
+
+<div class="layout">
+
+    <div class="side-images">
+        <img src="image/p1.jpeg">
+        <img src="image/p2.jpeg">
+        <img src="image/p3.jpeg">
+        <img src="image/p4.jpeg">
+    </div>
+
+    <div class="table-container">
+
+        <table>
+
+            <tr><td>Full Name</td><td>Farah Atiqah Binti Suhimee</td></tr>
+
+            <tr><td>Age</td><td>41 Years Old</td></tr>
+
+            <tr><td>Date of Birth</td><td>7 December 1985</td></tr>
+
+            <tr><td>Place of Birth</td><td>Kulim, Kedah</td></tr>
+
+            <tr><td>Nationality</td><td>Malaysian</td></tr>
+
+            <tr><td>Occupation</td><td>Office Secretary</td></tr>
+
+            <tr><td>Current Status</td><td>Degree Student</td></tr>
+
+            <tr><td>Programme</td><td>Bachelor in Information Science (Library Management)</td></tr>
+
+            <tr><td>Institution</td><td>Universiti Teknologi MARA Kedah Branch</td></tr>
+
+            <tr><td>Languages</td><td>Malay, English</td></tr>
+
+            <tr><td>Hobbies / Interests</td><td>Creative portraiture, Shopping, Travelling, Spending time with family</td></tr>
+
+            <tr><td>Personal Strength</td><td>Strong determination, resilience and lifelong learning mindset</td></tr>
+
+        </table>
+
+    </div>
+
+    <div class="side-images">
+        <img src="image/p5.jpeg">
+        <img src="image/p6.jpeg">
+        <img src="image/p7.jpeg">
+        <img src="image/p8.jpeg">
+    </div>
+
+</div>
+
+<div class="music-box">
+
+    <h2>🎵 MY INSPIRATION PLAYLIST 🎵</h2>
+
+    <p>
+        “Music gives strength, comfort and inspiration throughout every journey in life.”
+    </p>
+
+    <p class="song-title">
+        Now Playing : <b>The Climb – Miley Cyrus</b>
+    </p>
+
+    <audio controls>
+        <source src="audio/Miley Cyrus - The Climb.mp3" type="audio/mpeg">
+    </audio>
+
+</div>
+
+<div class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-left">
+            <p>@FARAHATIQAH</p>
+            <p>Follow for more 🤍</p>
+        </div>
+
+        <div class="social-icons">
+
+            <a href="https://www.facebook.com" target="_blank">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="https://www.instagram.com" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="https://www.threads.net" target="_blank">
+                <i class="fab fa-threads"></i>
+            </a>
+
+            <a href="https://www.tiktok.com" target="_blank">
+                <i class="fab fa-tiktok"></i>
+            </a>
+
+            <a href="https://twitter.com" target="_blank">
+                <i class="fab fa-x-twitter"></i>
+            </a>
+
+            <a href="https://www.youtube.com" target="_blank">
+                <i class="fab fa-youtube"></i>
+            </a>
+
+            <a href="https://www.linkedin.com" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+    <p class="footer-bottom">
+        © 2026 Farah Atiqah | This website was created for IML470 Individual Project
+    </p>
+
+</div>
+
+</body>
+</html>

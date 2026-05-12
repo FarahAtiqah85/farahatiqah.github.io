@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Farah Atiqah - Skills</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to bottom, #ffffff, #f3f3f3);
+            overflow-x: hidden;
+            animation: fadeIn 1s ease-in;
+            cursor: default;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .navbar {
+            background-color: black;
+            padding: 18px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.2);
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 15px;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #cccccc;
+            letter-spacing: 2px;
+        }
+        .title {
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .title h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 58px;
+            letter-spacing: 4px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 15px;
+            letter-spacing: 2px;
+            margin-bottom: 50px;
+            font-style: italic;
+
+            overflow: hidden;
+            white-space: nowrap;
+            width: 0;
+            margin-left: auto;
+            margin-right: auto;
+
+            animation:
+            typing 4s steps(60,end) forwards;
+        }
+
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 60% }
+        }
+
+        .skills-container {
+            width: 65%;
+            margin: auto;
+        }
+
+        .skill {
+            background: rgba(255,255,255,0.8);
+            backdrop-filter: blur(10px);
+
+            padding: 22px;
+            border-radius: 18px;
+            margin-bottom: 28px;
+
+            box-shadow: 0px 5px 18px rgba(0,0,0,0.08);
+
+            transition: 0.4s;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+
+        .skill:hover {
+            transform: translateY(-8px) scale(1.01);
+
+            box-shadow:
+            0px 10px 25px rgba(0,0,0,0.12),
+            0px 0px 20px rgba(0,0,0,0.08);
+        }
+
+        .skill-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+        }
+
+        .skill-name {
+            font-size: 17px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .skill-percent {
+            font-size: 14px;
+            color: #555;
+        }
+
+        .bar {
+            width: 100%;
+            height: 15px;
+            background-color: #e0e0e0;
+            border-radius: 30px;
+            overflow: hidden;
+        }
+
+        .progress {
+            height: 15px;
+            border-radius: 30px;
+
+            background:
+            linear-gradient(to right,
+            black,
+            #555555);
+
+            animation: load 2.5s forwards;
+
+            box-shadow:
+            0px 0px 10px rgba(0,0,0,0.4);
+        }
+
+        @keyframes load {
+            from {
+                width: 0;
+            }
+        }
+
+        .p98 { width: 98%; }
+        .p95 { width: 95%; }
+        .p90 { width: 90%; }
+        .p85 { width: 85%; }
+        .p80 { width: 80%; }
+        .p100 { width: 100%; }
+
+
+        .quote-box {
+            width: 65%;
+            margin: 70px auto;
+
+            background: black;
+            color: white;
+
+            text-align: center;
+            padding: 30px;
+
+            border-radius: 18px;
+
+            font-size: 16px;
+            letter-spacing: 2px;
+            font-style: italic;
+
+            box-shadow:
+            0px 5px 20px rgba(0,0,0,0.25);
+
+            transition: 0.4s;
+        }
+
+        .star {
+            position: fixed;
+            color: rgba(0,0,0,0.08);
+            font-size: 22px;
+            animation: float 6s infinite ease-in-out;
+            z-index: -1;
+        }
+
+        .s1 { top: 10%; left: 5%; }
+        .s2 { top: 30%; right: 8%; }
+        .s3 { bottom: 20%; left: 12%; }
+        .s4 { bottom: 10%; right: 10%; }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+
+            50% { transform: translateY(-18px); }
+
+            100% { transform: translateY(0px); }
+        }
+
+        .footer {
+            background-color: black;
+            color: white;
+            padding: 20px 0;
+            margin-top: 80px;
+        }
+
+        .footer-top {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 35px;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+
+        .footer-left p {
+            margin: 3px 0;
+            font-size: 15px;
+        }
+
+        .social-icons {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .social-icons a {
+            color: white;
+            font-size: 32px;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #cccccc;
+            transform: translateY(-5px) scale(1.15);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 18px;
+            font-size: 14px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="star s1">✦</div>
+<div class="star s2">✦</div>
+<div class="star s3">✦</div>
+<div class="star s4">✦</div>
+
+<div class="navbar">
+    <a href="index.html">Homepage</a>
+    <a href="personal.html">Personal Detail</a>
+    <a href="education.html">Educational</a>
+    <a href="experience.html">Working Experience</a>
+    <a href="skills.html">Skills</a>
+    <a href="achievement.html">Achievement</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<div class="title">
+    <h1>🖤 SKILLS & EXPERTISE 🖤</h1>
+</div>
+
+<div class="subtitle">
+    “Skills are not only measured by ability, but by passion and consistency.”
+</div>
+
+<div class="skills-container">
+
+    <div class="skill">
+
+        <div class="skill-header">
+            <div class="skill-name">🗣 Communication Skills</div>
+            <div class="skill-percent">98%</div>
+        </div>
+
+        <div class="bar">
+            <div class="progress p98"></div>
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <div class="skill-header">
+            <div class="skill-name">⏰ Time Management</div>
+            <div class="skill-percent">95%</div>
+        </div>
+
+        <div class="bar">
+            <div class="progress p95"></div>
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <div class="skill-header">
+            <div class="skill-name">💻 Computer Skills</div>
+            <div class="skill-percent">85%</div>
+        </div>
+
+        <div class="bar">
+            <div class="progress p85"></div>
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <div class="skill-header">
+            <div class="skill-name">📚 Information Management</div>
+            <div class="skill-percent">80%</div>
+        </div>
+
+        <div class="bar">
+            <div class="progress p80"></div>
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <div class="skill-header">
+            <div class="skill-name">🧠 Problem Solving</div>
+            <div class="skill-percent">90%</div>
+        </div>
+
+        <div class="bar">
+            <div class="progress p90"></div>
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <div class="skill-header">
+            <div class="skill-name">🤝 Teamwork</div>
+            <div class="skill-percent">100%</div>
+        </div>
+
+        <div class="bar">
+            <div class="progress p100"></div>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-left">
+            <p>@FARAHATIQAH</p>
+            <p>Follow for more 🤍</p>
+        </div>
+
+        <div class="social-icons">
+
+            <a href="https://www.facebook.com" target="_blank">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="https://www.instagram.com" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="https://www.threads.net" target="_blank">
+                <i class="fab fa-threads"></i>
+            </a>
+
+            <a href="https://www.tiktok.com" target="_blank">
+                <i class="fab fa-tiktok"></i>
+            </a>
+
+            <a href="https://twitter.com" target="_blank">
+                <i class="fab fa-x-twitter"></i>
+            </a>
+
+            <a href="https://www.youtube.com" target="_blank">
+                <i class="fab fa-youtube"></i>
+            </a>
+
+	   <a href="https://www.linkedin.com" target="_blank">
+                <i class="fab fa-linkedin"></i>
+	   </a>
+        </div>
+
+    </div>
+
+    <p class="footer-bottom">
+        © 2026 Farah Atiqah | This website was created for IML470 Individual Project
+    </p>
+
+</div>
+
+</body>
+</html>

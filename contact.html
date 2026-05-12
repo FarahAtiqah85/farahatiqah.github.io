@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Farah Atiqah - Contact</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to bottom, #ffffff, #f5f5f5);
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        .navbar {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 15px;
+            transition: 0.3s;
+            letter-spacing: 1px;
+        }
+
+        .navbar a:hover {
+            color: #cccccc;
+            letter-spacing: 2px;
+        }
+
+        .title {
+            text-align: center;
+            margin: 45px 0 10px;
+        }
+
+        .title h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            margin-bottom: 12px;
+            letter-spacing: 2px;
+        }
+
+        .top-quote {
+            color: #666;
+            font-size: 15px;
+            letter-spacing: 2px;
+            font-style: italic;
+        }
+
+        .container {
+            width: 78%;
+            margin: 50px auto;
+            display: flex;
+            gap: 35px;
+            align-items: stretch;
+        }
+
+        .info {
+            width: 40%;
+            background-color: #bfbfbf;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0px 6px 18px rgba(0,0,0,0.1);
+            transition: 0.4s;
+        }
+
+        .info:hover {
+            transform: translateY(-5px);
+            background-color: #d9d9d9;
+        }
+
+        .info h2 {
+            margin-top: 0;
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+        }
+
+        .info p {
+            font-size: 15px;
+            margin: 20px 0;
+            line-height: 1.8;
+        }
+
+        .info a {
+            text-decoration: none;
+            color: black;
+            transition: 0.3s;
+            font-weight: 500;
+        }
+
+        .info a:hover {
+            color: #555;
+            letter-spacing: 1px;
+        }
+
+        .info i {
+            animation: floatIcon 3s ease-in-out infinite;
+            margin-right: 8px;
+        }
+
+        @keyframes floatIcon {
+
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-4px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        .form {
+            width: 60%;
+            background-color: white;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0px 6px 18px rgba(0,0,0,0.08);
+        }
+
+        .form h2 {
+            margin-top: 0;
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 18px;
+            border: 1px solid #ccc;
+            border-radius: 12px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 14px;
+            transition: 0.3s;
+            box-sizing: border-box;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: black;
+            box-shadow: 0px 0px 8px rgba(0,0,0,0.15);
+        }
+
+        textarea {
+            height: 130px;
+            resize: none;
+        }
+
+        button {
+            background-color: black;
+            color: white;
+            padding: 13px 28px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 14px;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #444;
+            transform: scale(1.05);
+        }
+
+        .footer {
+            background-color: black;
+            color: white;
+            padding: 25px 0;
+            margin-top: 60px;
+        }
+
+        .footer-top {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .footer-left {
+            text-align: center;
+        }
+
+        .footer-left p {
+            margin: 3px 0;
+            font-size: 15px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        .social-icons {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 18px;
+        }
+
+        .social-icons a {
+            color: white;
+            font-size: 30px;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #cccccc;
+            transform: translateY(-5px) scale(1.15);
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="index.html">Homepage</a>
+    <a href="personal.html">Personal Detail</a>
+    <a href="education.html">Educational</a>
+    <a href="experience.html">Working Experience</a>
+    <a href="skills.html">Skills</a>
+    <a href="achievement.html">Achievement</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<div class="title">
+
+    <h1>🖤 CONTACT ME 🖤</h1>
+
+    <p class="top-quote">
+        “Communication builds connection and inspiration.”
+    </p>
+
+</div>
+
+<div class="container">
+
+    <div class="info">
+
+        <h2>Let’s Connect ✨</h2>
+
+        <p>
+            <i class="fas fa-envelope"></i>
+            <b>Email:</b>
+
+            <a href="https://mail.google.com" target="_blank">
+                farahatiqah@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <i class="fas fa-phone"></i>
+            <b>Phone:</b>
+
+            <a href="https://web.whatsapp.com" target="_blank">
+                0123456789
+            </a>
+        </p>
+
+        <p>
+            <i class="fas fa-location-dot"></i>
+            <b>Location:</b>
+
+            <a href="https://maps.google.com" target="_blank">
+                Kedah, Malaysia
+            </a>
+        </p>
+
+        <p>
+            Feel free to reach out for collaboration, inquiries or meaningful connections 🖤
+        </p>
+
+    </div>
+
+    <div class="form">
+
+        <h2>Send Message</h2>
+
+        <form>
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea placeholder="Your Message"></textarea>
+
+            <button type="submit">
+                Send Message ✨
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<div class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-left">
+            <p>@FARAHATIQAH</p>
+            <p>Follow for more 🤍</p>
+        </div>
+
+        <div class="social-icons">
+
+            <a href="https://www.facebook.com" target="_blank">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="https://www.instagram.com" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="https://www.threads.net" target="_blank">
+                <i class="fab fa-threads"></i>
+            </a>
+
+            <a href="https://www.tiktok.com" target="_blank">
+                <i class="fab fa-tiktok"></i>
+            </a>
+
+            <a href="https://twitter.com" target="_blank">
+                <i class="fab fa-x-twitter"></i>
+            </a>
+
+            <a href="https://www.youtube.com" target="_blank">
+                <i class="fab fa-youtube"></i>
+            </a>
+
+            <a href="https://www.linkedin.com" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+    <p class="footer-bottom">
+        © 2026 Farah Atiqah | This website was created for IML470 Individual Project
+    </p>
+
+</div>
+
+</body>
+</html>

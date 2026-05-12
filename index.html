@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Farah Atiqah - Home</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+<style>
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: white;
+
+            display: flex;
+            flex-direction: column;
+            min-height: 90vh;
+
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        .navbar {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 15px;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #cccccc;
+            letter-spacing: 2px;
+        }
+
+        .banner {
+            background-color: black;
+            color: white;
+            padding: 10px;
+            font-size: 16px;
+            letter-spacing: 3px;
+        }
+
+        .container {
+            display: flex;
+            flex: 1;
+        }
+
+        .sidebar {
+            width: 25%;
+            background-color: #cfcfcf;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .logo {
+            font-family: 'Dancing Script', cursive;
+            font-size: 40px;
+            margin-bottom: 25px;
+        }
+
+        .sidebar h3 {
+            font-size: 16px;
+            letter-spacing: 2px;
+            margin-top: 20px;
+        }
+
+        .sidebar p {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .main {
+            width: 75%;
+            padding: 20px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .text-content {
+            margin-left: 60px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: slideUp 1s forwards;
+            animation-delay: 0.5s;
+        }
+
+        @keyframes slideUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 80px;
+            letter-spacing: 2px;
+            margin-bottom: 40px;
+        }
+
+        .roles {
+            font-size: 20px;
+            letter-spacing: 2px;
+        }
+
+        .profile-img {
+            width: 200px;
+            border-radius: 50%;
+            transition: 0.3s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        .profile-img:hover {
+            transform: scale(1.08);
+        }
+
+        .footer {
+            background-color: black;
+            color: white;
+            padding: 25px 0;
+        }
+
+        .footer-top {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .footer-left {
+            text-align: center;
+        }
+
+        .footer-left p {
+            margin: 3px 0;
+            font-size: 15px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        .social-icons {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 18px;
+        }
+
+        .social-icons a {
+            color: white;
+            font-size: 32px;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #cccccc;
+            transform: translateY(-5px) scale(1.15);
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="index.html">Homepage</a>
+    <a href="personal.html">Personal Detail</a>
+    <a href="education.html">Educational</a>
+    <a href="experience.html">Working Experience</a>
+    <a href="skills.html">Skills</a>
+    <a href="achievement.html">Achievement</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<div class="banner">
+    <marquee>✦ MY STORY, MY JOURNEY ✦ MY STORY, MY JOURNEY ✦ MY STORY, MY JOURNEY ✦</marquee>
+</div>
+
+<div class="container">
+
+    <div class="sidebar">
+
+        <div class="logo">fa</div>
+
+        <h3>🖤 ABOUT ME 🖤</h3>
+
+        <p>
+        A dedicated mother, student and career woman who believes in continuous growth and self-improvement.
+        </p>
+
+        <h3>🖤 QUOTE 🖤</h3>
+
+        <p><i>"Grace in her heart and strength in her soul."</i></p>
+
+    </div>
+
+    <div class="main">
+
+        <img src="image/backgroundfarah.jpg" class="profile-img">
+
+        <div class="text-content">
+
+            <h1>Farah Atiqah</h1>
+
+            <div class="roles">
+                <p>A MOTHER | A DAUGHTER</p>
+                <p>AN OFFICE SECRETARY | A STUDENT</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-left">
+            <p>@FARAHATIQAH</p>
+            <p>Follow for more 🤍</p>
+        </div>
+
+        <div class="social-icons">
+
+            <a href="https://www.facebook.com" target="_blank">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="https://www.instagram.com" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="https://www.threads.net" target="_blank">
+                <i class="fab fa-threads"></i>
+            </a>
+
+            <a href="https://www.tiktok.com" target="_blank">
+                <i class="fab fa-tiktok"></i>
+            </a>
+
+            <a href="https://twitter.com" target="_blank">
+                <i class="fab fa-x-twitter"></i>
+            </a>
+
+            <a href="https://www.youtube.com" target="_blank">
+                <i class="fab fa-youtube"></i>
+            </a>
+   
+	   <a href="https://www.linkedin.com" target="_blank">
+                <i class="fab fa-linkedin"></i>
+	   </a>
+        </div>
+
+    </div>
+
+    <p class="footer-bottom">
+        © 2026 Farah Atiqah | This website was created for IML470 Individual Project
+    </p>
+
+</div>
+
+</body>
+</html>
